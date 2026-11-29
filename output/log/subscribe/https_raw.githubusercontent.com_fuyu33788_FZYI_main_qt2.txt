@@ -134,7 +134,7 @@ CETV1,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226171/index.m3u8
 CETV2,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226170/index.m3u8
 CETV3,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226950/index.m3u8
 CETV4,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226940/index.m3u8
-内蒙古足球频道,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227720/index.m3u8
+足球频道,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227720/index.m3u8
 环球奇观,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227760/index.m3u8
 甘肃卫视,http://3872327.top:1225/udp/239.69.2.23:11292
 青海卫视,http://3872327.top:1225/udp/239.69.2.24:11298
