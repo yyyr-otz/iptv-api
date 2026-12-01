@@ -1226,6 +1226,7 @@ CETV-4,http://[2409:8087:1e01:23::10]:8112/000000001000/5000000012000283003/1.m3
 凤凰卫视,https://tv123.cc.cd/live.php?ch=726&sid=ddd5ef89880d892a5acaaa5fcd280442&exp=1795376311&sig=8e883c0869a91019761964bb53021dd2ca00dea8a0eb063a43124f244d83cb03
 凤凰卫视,https://tv123.cc.cd/live.php?ch=666&sid=96db8c086d32b6099968550827aadbd1&exp=1795641791&sig=995b1c49af5c32036e9613fe4e29de564105e1760fe8631a14990c7e4b1b1071
 凤凰卫视,https://tv123.cc.cd/live.php?ch=656&sid=a20c74fa6ba3dfc44364e54367fe0aba&exp=1795898079&sig=c8586cb1c5f9c7f0aa24245c0030e880de76cc9d3dc1fd9086f4043d2e95e781
+凤凰卫视,https://tv123.cc.cd/live.php?ch=1398&sid=ddaf6c72b12b4e08840fc53320cc5ffa&exp=1796187037&sig=5745aa4abac7bfb7a643b19049bd264536dcdfadad9ced3f2aed6ce9588bf142
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 TVBS亚洲,https://4gtv.158.qzz.io/163189/5c95e227-8109-4d5a-ad31-a5456eeba506/
 TVBS亚洲,https://4gtv.158.qzz.io/163189/ac9fc30c-1caf-401e-a373-9a8cc054b527/
@@ -1366,6 +1367,7 @@ Viutv,https://iptv.yang-1989.xyz/hk/34bp8z.m3u8
 东森综合,https://cdn.19891230.eu.org/api/ET-Variety-Channel/index.m3u8
 东森综合,https://ktpremium.world/live/LT1976F/A9177/1003297.ts
 东森综合,https://iptv.yang-1989.xyz/tw/3xms9k.m3u8
+东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
 东森超视,https://smart.pendy.dpdns.org/Smart.php?id=ettvsuper
 东森超视,https://hls-gateway.vpstv.net/streams/476234.m3u8
 东森超视,https://smart.946985.filegear-sg.me/smart.php?id=ettvsuper
@@ -1426,6 +1428,7 @@ Now华剧,http://api.mytv666.top/api/qwt.php?t=香港频道&id=Now華劇台
 靖天资讯,https://ktpremium.world/live/LT1976F/A9177/918596.ts
 靖天资讯,http://4gtv.cnlive.club/channel/3fae463b/index.m3u8?q=1784702901150
 靖天资讯,http://4gtv.cnlive.club/channel/3fae463b/index.m3u8?q=1784706116084
+靖天资讯,https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
 星卫娱乐,https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/refs/heads/main/tv.m3u
 星卫娱乐,https://raw.githubusercontent.com/mytv-android/BRTV-Live-M3U8/refs/heads/main/BRTV.m3u
 星卫娱乐,https://live.ottiptv.cc/huya/880203
@@ -1602,6 +1605,7 @@ NewTV动作电影,http://ott.mobaibox.com/PLTV/4/224/3221227606/index.m3u8
 靖天戏剧,https://cdn12.178.indevs.in/163189/jtxj
 靖天戏剧,http://4gtv.cnlive.club/channel/3f07b409/index.m3u8?q=1784706116084
 靖天戏剧,https://ktpremium.world/live/LT1976F/A9177/918600.ts
+靖天戏剧,https://hrtv.118138.xyz/hr/6Z2W5aSp5oiP5Ymn.m3u8
 星卫娱乐,https://raw.githubusercontent.com/mytv-android/China-TV-Live-M3U8/refs/heads/main/tv.m3u
 星卫娱乐,https://raw.githubusercontent.com/mytv-android/BRTV-Live-M3U8/refs/heads/main/BRTV.m3u
 星卫娱乐,https://live.ottiptv.cc/huya/880203
