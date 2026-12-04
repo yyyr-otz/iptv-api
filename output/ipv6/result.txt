@@ -1309,6 +1309,8 @@ Viutv,https://cdn.qd.je/163189.php?id=viu
 Viutv,https://10.fast.hidns.vip/163189/viu/
 Viutv,https://10.fast.hidns.vip/163189/viu/video/index.php
 Viutv,https://iptv.yang-1989.xyz/hk/34bp8z.m3u8
+Viutv,http://cdn5.163189.xyz/163189/viu
+Viutv,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
 三立台湾,http://php.666230.xyz/smt.php?id=sanlitaiwan
 三立台湾,https://smart.946985.filegear-sg.me/smart.php?id=sanlitaiwan
 三立台湾,https://tv1288.xyz/tw.php?id=sltw
@@ -1416,6 +1418,7 @@ Now华剧,http://kaniptv.com/xz/xz.php?name=Now%E5%8D%8E%E5%89%A7%E5%8F%B0&index
 Now华剧,http://kaniptv.com/xz/xz.php?name=Now%E5%8D%8E%E5%89%A7%E5%8F%B0&index=1
 Now华剧,http://kaniptv.com/xz/xz.php?name=Now%E5%8D%8E%E5%89%A7%E5%8F%B0&index=2
 Now华剧,http://api.mytv666.top/api/qwt.php?t=香港频道&id=Now華劇台
+Now华剧,https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
 靖天资讯,https://hls-gateway.vpstv.net/streams/476258.m3u8
 靖天资讯,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv065
 靖天资讯,https://mao.ffmking888.dpdns.org/?id=6Z2W5aSp6LOH6KiK5Yaw&auth=30234cedf871581989d3c91a3daec1e9f50e024aafcfa2247e7d44d91bb8d02fbc3f571b2d67f9d82642cc1d0f133d89
