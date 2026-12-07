@@ -1300,6 +1300,7 @@ TVBS亚洲,http://tv123.cc.cd/live.php?ch=1561&sid=af198341a5a0bfb43b4ab96a88b19
 纬来育乐,http://tv123.cc.cd/live.php?ch=547&sid=2374bdd3b037fece7b63e0f90c608da1&exp=1786374444&sig=d8ba7f02d1a204adfc726e2d206679136b3c9a85459579bf82a55dc9c09d93c1
 J2,http://api.kkitv.itv888.vip:8080/streams/48uxa7dlbga/index.m3u8
 J2,https://hls-gateway.vpstv.net/streams/476932.m3u8
+J2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1615
 Viutv,http://api.kkitv.itv888.vip:8080/streams/bvdslcl5cts/index.m3u8
 Viutv,http://smt.1678520.xyz/smt3.2.3.php?id=viu1_twn
 Viutv,https://cdn.qd.je/163189/viu
@@ -1414,6 +1415,7 @@ Now剧集,http://kaniptv.com/xz/xz.php?name=Now%E5%89%A7%E9%9B%86%E5%8F%B0&index
 Now剧集,http://kaniptv.com/xz/xz.php?name=Now%E5%89%A7%E9%9B%86%E5%8F%B0&index=1
 Now剧集,http://kaniptv.com/xz/xz.php?name=Now%E5%89%A7%E9%9B%86%E5%8F%B0&index=2
 Now剧集,http://api.mytv666.top/api/qwt.php?t=香港频道&id=Now劇集台
+Now剧集,https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
 Now华剧,http://kaniptv.com/xz/xz.php?name=Now%E5%8D%8E%E5%89%A7%E5%8F%B0&index=0
 Now华剧,http://kaniptv.com/xz/xz.php?name=Now%E5%8D%8E%E5%89%A7%E5%8F%B0&index=1
 Now华剧,http://kaniptv.com/xz/xz.php?name=Now%E5%8D%8E%E5%89%A7%E5%8F%B0&index=2
